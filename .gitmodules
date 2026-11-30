@@ -1,0 +1,6 @@
+[submodule "test-lab"]
+	path = test-lab
+	url = git@github.com:shadow-opt/test-lab.git
+[submodule "test-lab-private"]
+	path = test-lab-private
+	url = git@github.com:shadow-opt/test-lab-private.git
