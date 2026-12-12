@@ -2,7 +2,7 @@
 
 C++17 软件工程与 Gitlet 实验课程的教师管理总仓库，通过 Git Submodule 组织学生端公开仓库与教师端私有评测仓库：
 
-- `test-lab`（建议设为 Public）：面向学生的课程仓库，包含讲义、Starter 代码、构建配置与本地公开自测。
+- `test-lab`（Public）：面向学生的课程仓库，包含讲义、Starter 代码、构建配置与本地公开自测。
 - `test-lab-private`（必须设为 Private）：面向教师/助教的私有评测仓库，包含参考解答、私有验收测试集与临时目录独立评测脚本 `scripts/grade.py`。
 
 ## 克隆本仓库（含子模块）
