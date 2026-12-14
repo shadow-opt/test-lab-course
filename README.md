@@ -25,6 +25,10 @@ git submodule update --init --recursive
 python3 test-lab-private/scripts/grade.py --use-solutions --lab all
 ```
 
+## 学生交卷与助教收件
+
+只向学生分发 `test-lab`。学生按[交卷指南](test-lab/docs/05-submit.md)把实现和 Lab 0 的 Git 历史文件推送到自己的 GitHub 仓库。助教取回指定提交后按[教师端说明](test-lab-private/README.md)在受限环境内运行评测。发布前可执行 `python3 test-lab-private/scripts/test_submission.py -v` 验证离线交卷流程。
+
 ## 推送到 GitHub（建好三个远端空仓库后）
 
 ```bash
